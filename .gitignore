@@ -1,0 +1,9 @@
+outputs/
+build/
+*.egg-info/
+__pycache__/
+*.so
+*.c
+.DS_Store
+*.pdf
+*.tex

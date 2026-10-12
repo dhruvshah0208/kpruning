@@ -1,0 +1,398 @@
+{
+ "Kernel-MPV-SPV_v2/__init__.py": {
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "size": 0
+ },
+ "Kernel-MPV-SPV_v2/__pycache__/test_eigenfunc_quality_Kernel_SPV.cpython-311.pyc": {
+  "sha256": "c927ab413577d94ee2d60c1439b1eceb4080d87df989a6f166716e998a428e91",
+  "size": 18928
+ },
+ "Kernel-MPV-SPV_v2/docs/kernel-SPV-8pages.pdf": {
+  "sha256": "2091f49b0065f0f3e70d71218859b76c607753ded8d4691b9e1b4c668cd91f5e",
+  "size": 583271
+ },
+ "Kernel-MPV-SPV_v2/docs/kernel-SPV-8pages.tex": {
+  "sha256": "ea67b3caeb0e86f7ae1bdda2be0038714949e433f9dcb9e64ab2fe3656208062",
+  "size": 83562
+ },
+ "Kernel-MPV-SPV_v2/experiments/Nystrom_expts.py": {
+  "sha256": "b2c42b2e15725c4d9b719b4eaa70f4a15398574af99d9169841cccf65abe268f",
+  "size": 6459
+ },
+ "Kernel-MPV-SPV_v2/experiments/__pycache__/Nystrom_expts.cpython-311.pyc": {
+  "sha256": "4ab0494a11f5c2a6ff304bca91f0e8b9c85690975f3b0395691c7955673bcdd4",
+  "size": 9106
+ },
+ "Kernel-MPV-SPV_v2/experiments/__pycache__/final_attempt.cpython-311.pyc": {
+  "sha256": "804b26d41b966cd640a6b1e6ee71ef6bcd2edfbe20b8680ced9fbe59e941a2e7",
+  "size": 12924
+ },
+ "Kernel-MPV-SPV_v2/experiments/__pycache__/test_conservatism_IPT.cpython-311.pyc": {
+  "sha256": "23751a5b8bab0f3a456b226fe96fef3605ef1895bff69505ee41d5cae3678183",
+  "size": 14042
+ },
+ "Kernel-MPV-SPV_v2/experiments/final_attempt.py": {
+  "sha256": "be70bdb0da42ccb7686afa17dcaeba4b8fd1fa325c7ca05567a34342fa564ec9",
+  "size": 10809
+ },
+ "Kernel-MPV-SPV_v2/experiments/test_Nystrom_pa.py": {
+  "sha256": "a97d19d2d5386c3b4c678aa0eb549c93a5dffe541d490729c3dd4b725b51e639",
+  "size": 7848
+ },
+ "Kernel-MPV-SPV_v2/experiments/test_baseline_pa.py": {
+  "sha256": "911efccfe83fc370e72e22f69309f209fa666fbaf3a166f22aaa682efeae5686",
+  "size": 3647
+ },
+ "Kernel-MPV-SPV_v2/experiments/test_conservatism_IPT.py": {
+  "sha256": "58efe342a2546c9706102783ae793b3139ce0d0bca6baeb8f8173bdbb688360c",
+  "size": 9759
+ },
+ "Kernel-MPV-SPV_v2/experiments/test_damped_duffing.py": {
+  "sha256": "9094ee213277d0cb3999c71ad04ce7ef6e21e8f2488c4e0ef45806de2bbf7df7",
+  "size": 7275
+ },
+ "Kernel-MPV-SPV_v2/experiments/test_eigenfunc_quality_Kernel_SPV.py": {
+  "sha256": "98638c3c18d46c0970efea3a792e40ec90c862e5b23a1d81f5385269683f8de8",
+  "size": 16994
+ },
+ "Kernel-MPV-SPV_v2/notebooks/test_approx_pa.ipynb": {
+  "sha256": "b19ae8aa73c805153ee2c8a2a74163ea238315b57514a0031800f4a6f15c6fc7",
+  "size": 58942
+ },
+ "Kernel-MPV-SPV_v2/notebooks/test_damped_duffing.ipynb": {
+  "sha256": "c632b6d98644fc00461d6a958ca8bab0f09970c8a92260d26d95df51fa7a1581",
+  "size": 610268
+ },
+ "Kernel-MPV-SPV_v2/notebooks/test_pred_errors.ipynb": {
+  "sha256": "5663d96c4c1af8ebfb4eb5377d3bc0ab7d118e3dd1266a8b94f711cd60ef9810",
+  "size": 25255
+ },
+ "Kernel-MPV-SPV_v2/outputs/logs/experiment_logs.txt": {
+  "sha256": "50a5605683c2a34def210731fa9cda949de4f669fd6c36c146ea19f88411923d",
+  "size": 43522
+ },
+ "Kernel-MPV-SPV_v2/outputs/logs/experiment_logs_Wendland.txt": {
+  "sha256": "d6d2c4312de3cdf95f280f718e074a5b4b28d7201aff6c513ab7e0a71b234617",
+  "size": 44972
+ },
+ "Kernel-MPV-SPV_v2/outputs/pkl/error_eigenfunc_5_steps.pkl": {
+  "sha256": "56e1ee30b207bab090454633e35dd0ce6f9b88224288db46eabaa2ea2e9f1d2a",
+  "size": 240251
+ },
+ "Kernel-MPV-SPV_v2/outputs/pkl/error_eigenfunc_5_stepstest_pred_errors_duffing.pkl": {
+  "sha256": "be702886a5c9393fa5170abc20c3196c99b67b2917c10347b0859abbe5655283",
+  "size": 240251
+ },
+ "Kernel-MPV-SPV_v2/outputs/pkl/errors_eval_x1.pkl": {
+  "sha256": "9de20f8731ede9c9fe394a424ae2cacc1cee295f7a5bb734ef2f6993a688bdda",
+  "size": 240251
+ },
+ "Kernel-MPV-SPV_v2/outputs/pkl/errors_eval_x2.pkl": {
+  "sha256": "a3208d685d520a6baa172fd85bf76fc80d1e46453cc6849e76a163ddbcf380a0",
+  "size": 240251
+ },
+ "Kernel-MPV-SPV_v2/outputs/pkl/evaluation_gridstest_pred_errors_duffing.pkl": {
+  "sha256": "e344e47780eecc45aff748314996fa5e70d7d8e3cb5dd8ff3deddab1e130c75d",
+  "size": 160228
+ },
+ "Kernel-MPV-SPV_v2/outputs/pkl/grids.pkl": {
+  "sha256": "e344e47780eecc45aff748314996fa5e70d7d8e3cb5dd8ff3deddab1e130c75d",
+  "size": 160228
+ },
+ "Kernel-MPV-SPV_v2/outputs/pkl/pruned_results_approx_test_pred_errors_duffing.pkl": {
+  "mtime_ns": 1775052854000000000,
+  "size": 3719557333
+ },
+ "Kernel-MPV-SPV_v2/outputs/pkl/pruned_results_exact_test_pred_errors_duffing.pkl": {
+  "mtime_ns": 1775052778000000000,
+  "size": 1552837331
+ },
+ "Kernel-MPV-SPV_v2/plots/Kernel_SPV_linear_system.png": {
+  "sha256": "8ef3a5482ee8f471f79784bb019c36d7928c0b4cd586297a17c6ed8c8fe3cd65",
+  "size": 29080
+ },
+ "Kernel-MPV-SPV_v2/plots/plot_lifted_errors.py": {
+  "sha256": "3bec1ac773873c9bcaf01b20f5564cf71f12e6e21c226ee6153b355a41bfe83d",
+  "size": 3835
+ },
+ "Kernel-MPV-SPV_v2/plots/plot_results_nystrom_expt_pa.py": {
+  "sha256": "9eb5786a368589e384dd458192aa3312814762848f85840a45a4f4549eb7440d",
+  "size": 4018
+ },
+ "Kernel-MPV-SPV_v2/plots/pruned_linear_system.png": {
+  "sha256": "3876e5b3bf06478c6def2827e56d4117758957448fc6cce270361ee089c3db3b",
+  "size": 49931
+ },
+ "Kernel-MPV-SPV_v2/pyproject.toml": {
+  "sha256": "f92cb5d7a9e4b1236722c6babd08ec90007358760a65033cf292097480aed761",
+  "size": 422
+ },
+ "Kernel-MPV-SPV_v2/src/kernel_mpv_spv.egg-info/PKG-INFO": {
+  "sha256": "69e473e538614018dd227ad334220687b9bd6fa8ffe2b492221f3c6d987759be",
+  "size": 122
+ },
+ "Kernel-MPV-SPV_v2/src/kernel_mpv_spv.egg-info/SOURCES.txt": {
+  "sha256": "a47a878c20a9b57fad3cdfe63e986fd83c090162d8123171689186c9a06a0a19",
+  "size": 354
+ },
+ "Kernel-MPV-SPV_v2/src/kernel_mpv_spv.egg-info/dependency_links.txt": {
+  "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "size": 1
+ },
+ "Kernel-MPV-SPV_v2/src/kernel_mpv_spv.egg-info/top_level.txt": {
+  "sha256": "acf93d964ac8abfaf9d9e7756394f8fe186cf664bfed044532169625c3993243",
+  "size": 15
+ },
+ "Kernel-MPV-SPV_v2/src/kernel_mpv_spv/__init__.py": {
+  "sha256": "1ce5203f960ba24defd1d0ee55bb7a7e072b5bc9e5a9fd3ef3a3a96b5aed62e0",
+  "size": 52
+ },
+ "Kernel-MPV-SPV_v2/src/kernel_mpv_spv/__pycache__/__init__.cpython-311.pyc": {
+  "sha256": "7de9ed119458e1cbc81592f2273a5185f7f4a228cbd8a7e310c67246480c599e",
+  "size": 338
+ },
+ "Kernel-MPV-SPV_v2/src/kernel_mpv_spv/__pycache__/dynamical_systems.cpython-311.pyc": {
+  "sha256": "5a952d20cff756b65a410ca6627c1144d7dc91308d2f3899bca1a15217d38874",
+  "size": 28276
+ },
+ "Kernel-MPV-SPV_v2/src/kernel_mpv_spv/__pycache__/kernel_EDMD.cpython-311.pyc": {
+  "sha256": "d903fd342e854ab3567a6c7a4373468f7c10a159f4e6a8fb89c58253f4d83a3e",
+  "size": 25808
+ },
+ "Kernel-MPV-SPV_v2/src/kernel_mpv_spv/__pycache__/kernel_functions.cpython-311.pyc": {
+  "sha256": "19169ddefbce7d69d5ae719cd583791b1e04e89a2c5ea4684be17b9e219fc05f",
+  "size": 26383
+ },
+ "Kernel-MPV-SPV_v2/src/kernel_mpv_spv/__pycache__/utils.cpython-311.pyc": {
+  "sha256": "fa5f17104e3543109760aa4adb701c47feecea28e8e1cf2ed036c6ae2824300f",
+  "size": 11839
+ },
+ "Kernel-MPV-SPV_v2/src/kernel_mpv_spv/dynamical_systems.py": {
+  "sha256": "cd21fba67755ad1b564f5c41c85959ae9417b5fe628b48652356df8a1b7e4132",
+  "size": 18052
+ },
+ "Kernel-MPV-SPV_v2/src/kernel_mpv_spv/kernel_EDMD.py": {
+  "sha256": "fd3e46ad64420813aa067f86f29fc1de00f0ef08d33c2f012d80e3dc73e4cbf2",
+  "size": 21686
+ },
+ "Kernel-MPV-SPV_v2/src/kernel_mpv_spv/kernel_functions.py": {
+  "sha256": "b0bffeb9d320de972fd42b133336405ce55e2ae80c3304079c9d903934f3e106",
+  "size": 21682
+ },
+ "Kernel-MPV-SPV_v2/src/kernel_mpv_spv/utils.py": {
+  "sha256": "7540f13ea441606389e08c30aeb4c13556707503945810edc28876c8e7aecfea",
+  "size": 9107
+ },
+ "MPV-SPV-pruning-code/.vscode/c_cpp_properties.json": {
+  "sha256": "109b1efdc4acc26e44242e2b2c5b2c0cdc664007d5f2bf43c767a114c4c7e475",
+  "size": 375
+ },
+ "MPV-SPV-pruning-code/.vscode/settings.json": {
+  "sha256": "d054dff6d3f1b584a7ece75dc460a3208712afc8a3a1d630f836cb87ffd7d07a",
+  "size": 42
+ },
+ "MPV-SPV-pruning-code/MPV_SPV_pruning_code.egg-info/PKG-INFO": {
+  "sha256": "3a4cbd3dec3502b03f06b93c8592b5335eca6368b314b400f972e2760a122d8d",
+  "size": 62
+ },
+ "MPV-SPV-pruning-code/MPV_SPV_pruning_code.egg-info/SOURCES.txt": {
+  "sha256": "3572b53d0aeba2be7be5ba0da1b3f1240c9cb532eb0bea3f99e9c658f23b8938",
+  "size": 287
+ },
+ "MPV-SPV-pruning-code/MPV_SPV_pruning_code.egg-info/dependency_links.txt": {
+  "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "size": 1
+ },
+ "MPV-SPV-pruning-code/MPV_SPV_pruning_code.egg-info/top_level.txt": {
+  "sha256": "ef8aed55fba64258003f3479ff60a060ddb8301d170110a0d2dfa0ce4ea04eb3",
+  "size": 4
+ },
+ "MPV-SPV-pruning-code/docs/MPV-SPV-TAC.pdf": {
+  "sha256": "34f1dce1af3d4383ed1b6173b1fa4052ef202061dafa7657d34f0cb088a7a568",
+  "size": 2665221
+ },
+ "MPV-SPV-pruning-code/docs/MPV-SPV-TAC.tex": {
+  "sha256": "ac0706c1d4d921e63ea771f61d2a9fe6a4cc4d515df7e2125ac3f3cfc5a4b983",
+  "size": 147015
+ },
+ "MPV-SPV-pruning-code/plots_saved/Timing_comparison.png": {
+  "sha256": "4586f04151749a2fb18865e4438359e7fe95dd19c9266428fdc45573b3d9b189",
+  "size": 102197
+ },
+ "MPV-SPV-pruning-code/plots_saved/numerical_accuracy.png": {
+  "sha256": "aa74b3828368fd6466fbd03bab120aab9912730abdcbdc6a857c823d0321b098",
+  "size": 85500
+ },
+ "MPV-SPV-pruning-code/plots_saved/scalability.png": {
+  "sha256": "6a3a420cf215da1fa4d8c3dc3710edc7375c745d0944d843ac190c4006c880c8",
+  "size": 85758
+ },
+ "MPV-SPV-pruning-code/results/Duffing_oscillator.ipynb": {
+  "sha256": "d0bc6d4cd78f79da1a2f86fb91329b179e122768c47379148582b98e4dbe80e2",
+  "size": 1858417
+ },
+ "MPV-SPV-pruning-code/results/Lorenz_system.ipynb": {
+  "sha256": "d503af0c2e7e9da2504cfac8ef029cc754ec2db0b774c927069be5b48b72518e",
+  "size": 1206035
+ },
+ "MPV-SPV-pruning-code/results/__pycache__/helper_functions.cpython-311.pyc": {
+  "sha256": "c037daf7024d884d4c29e4b5a7a2dd461749a75db405c9f567237f096f0b519f",
+  "size": 9785
+ },
+ "MPV-SPV-pruning-code/results/__pycache__/test_pre_pruning_sequence.cpython-311.pyc": {
+  "sha256": "2a3e199618a75a01fad01e3fc09a971c07b90e071d3ec9f080f59bae92135114",
+  "size": 4050
+ },
+ "MPV-SPV-pruning-code/results/__pycache__/test_speed_accuracy_all_pruning.cpython-311.pyc": {
+  "sha256": "a833e9413643c2c95d001026ac0d5a507cc4c46854e01f0f9f8d8b3e621a6896",
+  "size": 17281
+ },
+ "MPV-SPV-pruning-code/results/numerical_issues_scaling.ipynb": {
+  "sha256": "c44df1d304be6faebeec9f8a19938b7e8c8a70164aba85bc8ce19e611e9c6b20",
+  "size": 355902
+ },
+ "MPV-SPV-pruning-code/results/sys1_2d_nonlinear.ipynb": {
+  "sha256": "d313939112afcc48e2a3e287008792e5d5922464a2841b122abead1bb94c170b",
+  "size": 1055685
+ },
+ "MPV-SPV-pruning-code/results/test_anti_pruning.ipynb": {
+  "sha256": "62edad211a6fdfa9f6830ac8366bd883b5ee7750c19a535de8cc34391e35fdb3",
+  "size": 367670
+ },
+ "MPV-SPV-pruning-code/results/test_deep_Koopman.ipynb": {
+  "sha256": "c0ad570890afe24c2aa7905f251f733537d3dd045323277443787116a9c6a943",
+  "size": 638629
+ },
+ "MPV-SPV-pruning-code/results/test_deep_koopman_learning.py": {
+  "sha256": "dd95aec09f4fed0481f3099f62e34adb788a065f63d4076c7cf95245419ccecf",
+  "size": 3637
+ },
+ "MPV-SPV-pruning-code/results/test_pre_pruning_sequence.py": {
+  "sha256": "0635aed11dd0337aa05d0e7f212dc365ec12d2657a72902f3d93314ea1b17202",
+  "size": 2902
+ },
+ "MPV-SPV-pruning-code/results/test_rGD_retention.ipynb": {
+  "sha256": "948836e513ece7c0f2983f1ecbfd681b4d3ed3f6580cb4693d7694c029de5b6d",
+  "size": 484681
+ },
+ "MPV-SPV-pruning-code/results/test_speed_accuracy_all_pruning.py": {
+  "sha256": "400136d9c2cfffb66f8f8e1b288b4abd8f2bc159089d96574c6333264569be79",
+  "size": 16176
+ },
+ "MPV-SPV-pruning-code/results/test_wendland_basis.ipynb": {
+  "sha256": "621f9c0244b88541e1a24a4a6bd6d3639b72627670b84b8f2d723ea76409a06a",
+  "size": 1549149
+ },
+ "MPV-SPV-pruning-code/results/van_der_pol.ipynb": {
+  "sha256": "8d9f27caf349c3f52b091fdabf7a73ad3a19f4b0f4288b3fb8d303626927ab2d",
+  "size": 3311485
+ },
+ "MPV-SPV-pruning-code/setup.py": {
+  "sha256": "e85130ecd43f63aa53beeb68fa73a9acf4a2b32bb2e2fecfe5798e45411231fb",
+  "size": 135
+ },
+ "MPV-SPV-pruning-code/src/DeepKoopman.py": {
+  "sha256": "2f97511924c82bc0e976d7f2487dae9426b183ec2b42dd13ad728ce348961618",
+  "size": 4745
+ },
+ "MPV-SPV-pruning-code/src/LAPACK/README.md": {
+  "sha256": "46a8efd13c8786233e57553394c643a49cd417baefc92a9abb66ed89a1c31691",
+  "size": 912
+ },
+ "MPV-SPV-pruning-code/src/LAPACK/build/lib.macosx-11.1-arm64-cpython-311/rank1_dlaed9.cpython-311-darwin.so": {
+  "sha256": "f8aa7a6a24cbd148f1402862bad811fc8729e20847e71973a9c863e4c1340203",
+  "size": 102880
+ },
+ "MPV-SPV-pruning-code/src/LAPACK/build/temp.macosx-11.1-arm64-cpython-311/rank1_dlaed9.o": {
+  "sha256": "e2b7d092e8fefbde81f46bee8054f5362f785468d48935a2742cf8d513dd10c4",
+  "size": 95728
+ },
+ "MPV-SPV-pruning-code/src/LAPACK/extern_lapack.h": {
+  "sha256": "f873078dc178979a27c735694d2b64caa68616d410a3e27e354e8f2f1204c19d",
+  "size": 372
+ },
+ "MPV-SPV-pruning-code/src/LAPACK/pyproject.toml": {
+  "sha256": "97228dbfd009175bf582832f58d873c03cc5d5d38dd5c3de315fb32a52ecaa2e",
+  "size": 128
+ },
+ "MPV-SPV-pruning-code/src/LAPACK/rank1_dlaed9.c": {
+  "sha256": "49145f69f674a4dc695e14ba42e3fd7e95c228e77877a4b0b6fcd3bb245a8bcd",
+  "size": 535886
+ },
+ "MPV-SPV-pruning-code/src/LAPACK/rank1_dlaed9.cpython-311-darwin.so": {
+  "sha256": "f8aa7a6a24cbd148f1402862bad811fc8729e20847e71973a9c863e4c1340203",
+  "size": 102880
+ },
+ "MPV-SPV-pruning-code/src/LAPACK/rank1_dlaed9.pyx": {
+  "sha256": "00700d9d3c2ba59b06156edc58d0bd4cea22832fe12c6f423f1ab22d8d91a1c1",
+  "size": 3153
+ },
+ "MPV-SPV-pruning-code/src/LAPACK/setup.cfg": {
+  "sha256": "cfb21349c3e50353fe8c4d3f59d80092799f415371256ef858d9824ba7986fc2",
+  "size": 229
+ },
+ "MPV-SPV-pruning-code/src/LAPACK/setup.py": {
+  "sha256": "c0b48066e00b1fa3754223dd54d0649b8e2429e9a3011d46a93f85ae63bb4607",
+  "size": 1157
+ },
+ "MPV-SPV-pruning-code/src/LAPACK/test.py": {
+  "sha256": "c5ff6ce31965e0ab433485b45082e9133db6833490c957dd8a589f3ff4f70940",
+  "size": 1001
+ },
+ "MPV-SPV-pruning-code/src/__init__.py": {
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "size": 0
+ },
+ "MPV-SPV-pruning-code/src/__pycache__/DeepKoopman.cpython-311.pyc": {
+  "sha256": "321e6164658aa12a969b393fde8fcf96bbcaf1ea1b63ce828358c117d188af77",
+  "size": 6815
+ },
+ "MPV-SPV-pruning-code/src/__pycache__/__init__.cpython-311.pyc": {
+  "sha256": "1bc4a17ec9854d7ee771ae036075d158e71a3c5624826586328c4b3985e86ca1",
+  "size": 268
+ },
+ "MPV-SPV-pruning-code/src/__pycache__/basis_functions.cpython-311.pyc": {
+  "sha256": "67b04e6ff683aca1c84f99afe464b6d77d9858ccadeb56f7840ea3ea7fdd173e",
+  "size": 40742
+ },
+ "MPV-SPV-pruning-code/src/__pycache__/core.cpython-311.pyc": {
+  "sha256": "58159fa6a7cf52500f0578b8b38890511a5026ea757636e5b667ed8d00f00f99",
+  "size": 7058
+ },
+ "MPV-SPV-pruning-code/src/__pycache__/dynamical_systems.cpython-311.pyc": {
+  "sha256": "09c5d3c685b5886c307a1a082d52ad03d31c0144710ba0adde088010eb46aebd",
+  "size": 46101
+ },
+ "MPV-SPV-pruning-code/src/__pycache__/helper_functions.cpython-311.pyc": {
+  "sha256": "6da489bac648769c290acb08c26c812f96ecbf9c17904f43fc1c594f62bc40fb",
+  "size": 9805
+ },
+ "MPV-SPV-pruning-code/src/__pycache__/pruning_algorithms.cpython-311.pyc": {
+  "sha256": "3900d012c46cbe1f44bdb0c168a712453920c7913318116cd392bcb710bddbb8",
+  "size": 20856
+ },
+ "MPV-SPV-pruning-code/src/__pycache__/utils.cpython-311.pyc": {
+  "sha256": "62d17de5867118f155e909266e91ed76624cf037539baa17611582fb7ca8d3f2",
+  "size": 30453
+ },
+ "MPV-SPV-pruning-code/src/basis_functions.py": {
+  "sha256": "f83dce663b3dd0845837132ce1c634205a3a003caedcedf01b0ad0c61c4bafaa",
+  "size": 28304
+ },
+ "MPV-SPV-pruning-code/src/dynamical_systems.py": {
+  "sha256": "5108225cc883501c3a6d7f155b353958d8c53463cf345ae3af07a9d712699f9f",
+  "size": 32196
+ },
+ "MPV-SPV-pruning-code/src/helper_functions.py": {
+  "sha256": "4ff7e74e5d81b39d0c84de8239b8fd1dd7e5f93456de3c7df13594049926c779",
+  "size": 7361
+ },
+ "MPV-SPV-pruning-code/src/pruning_algorithms.py": {
+  "sha256": "4a2fa35012b8becbbfd214f75946d0af2226e1c685dc6fe28fc94d06bfddcca1",
+  "size": 22140
+ },
+ "MPV-SPV-pruning-code/src/utils.py": {
+  "sha256": "7307391f9ad114ec0ae04c5b3ba71b31506c90a1a922be12e166b1b374e5ef27",
+  "size": 21436
+ }
+}

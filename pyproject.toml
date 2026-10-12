@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel", "Cython>=3.0", "numpy", "scipy"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kpruning"
+version = "0.1.0"
+description = "Koopman subspace pruning via principal vectors (L2 and RKHS)"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "matplotlib", "scikit-learn", "tabulate"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: runs every experiment script in --quick mode"]
+filterwarnings = ["ignore::DeprecationWarning:pyparsing.*", "ignore::DeprecationWarning:matplotlib.*"]
